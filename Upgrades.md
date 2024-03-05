@@ -13,6 +13,7 @@
 
 ## Selected for Next Deployment v1.1.0
 
+* Add ci pipelines for testing and possibly deployment. Setup dev branch. 
 * Update README with database setup instructions.
 * Add support for Mission Control and add their documents. 
 * Add error handling to database calls, return safely, and ping admins on discord. 
