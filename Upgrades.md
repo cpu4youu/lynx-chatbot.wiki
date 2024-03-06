@@ -14,6 +14,8 @@
 ## Selected for Next Deployment v1.1.0
 
 * Add ci pipelines for testing and possibly deployment. Setup dev branch. 
+* Add commitlint as seen https://www.freecodecamp.org/news/how-to-use-commitlint-to-write-good-commit-messages/ 
+* Add changelog support as seen https://github.com/conventional-changelog/standard-version
 * Update README with database setup instructions.
 * Add support for Mission Control and add their documents. 
 * Add error handling to database calls, return safely, and ping admins on discord. 
